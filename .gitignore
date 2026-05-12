@@ -1,0 +1,89 @@
+# ============================================
+# .gitignore for Quartus II / Nios II SoC Project
+# ============================================
+
+# === Quartus Build Database ===
+db/
+incremental_db/
+
+# === Quartus Compilation Output ===
+output_files/
+
+# === Qsys Generated Files ===
+system/synthesis/
+system.bsf
+system.cmp
+system.html
+system.sopcinfo
+system_generation*.rpt
+
+# === Quartus Temp & Backup ===
+*.bak
+*.qws
+.qsys_edit/
+*.tcl~
+
+# === ModelSim / Simulation ===
+work/
+modelsim.ini
+transcript
+*.vcd
+*.vvp
+
+# === Nios II Application Build Artifacts ===
+software/Median/Median.elf
+software/Median/Median.map
+software/Median/Median.objdump
+software/Median/Makefile
+software/Median/.cproject
+software/Median/.project
+software/Median/.force_relink
+software/Median/obj/
+
+# === Nios II BSP (auto-generated, keep create-this-bsp + settings.bsp) ===
+software/Median_bsp/.cproject
+software/Median_bsp/.project
+software/Median_bsp/Makefile
+software/Median_bsp/HAL/
+software/Median_bsp/drivers/
+software/Median_bsp/obj/
+software/Median_bsp/libhal_bsp.a
+software/Median_bsp/linker.h
+software/Median_bsp/linker.x
+software/Median_bsp/mem_init.mk
+software/Median_bsp/memory.gdb
+software/Median_bsp/public.mk
+software/Median_bsp/summary.html
+software/Median_bsp/system.h
+software/Median_bsp/alt_sys_init.c
+software/.metadata/
+
+# === Python Cache ===
+__pycache__/
+*.pyc
+
+# === Temp / Generated Data ===
+_tmp_pdf_pages/
+checkpoints/
+nios_input_stream.txt
+nios_output/
+nios_image_meta.txt
+luudiecphi.txt
+
+# === Internal Documentation (not for repo) ===
+BAOCAO.md
+CHECKPOINT_*.md
+
+# === Test Data (large hex files, can regenerate) ===
+baitap1_nhieu/
+test2/
+test3/
+test4/
+test5/
+tools/sim_tb_median/
+tools/sim_core_count/
+tools/sim_wrapper_read/
+tb_median.vcd
+
+# === Misc ===
+*.vvp
