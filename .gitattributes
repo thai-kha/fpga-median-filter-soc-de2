@@ -1,0 +1,4 @@
+# Override GitHub Linguist language detection
+
+# ModelSim/QuestaSim scripts (.do) are detected as Stata by default — override to Tcl
+*.do linguist-language=Tcl
