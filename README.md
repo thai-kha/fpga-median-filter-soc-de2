@@ -246,4 +246,6 @@ This project demonstrates a complete SoC design flow on FPGA:
 
 ## 📄 License
 
-This project is provided for educational and reference purposes.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
